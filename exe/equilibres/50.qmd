@@ -8,7 +8,7 @@ $$
 
 À l'équilibre, la pression totale est de 1 atm et la pression du $\ce{NOCl}$ est de 0.64 atm.
 
-a. Calculer les pressions partielles de \ce{NO} et de \ce{Cl2} dans le système.
+a. Calculer les pressions partielles de $\ce{NO}$ et de $\ce{Cl2}$ dans le système.
 \vspace{\stretch{1}}
 b.  Calculer la constante d'équilibre K~p~.
 \vspace{\stretch{1}}
