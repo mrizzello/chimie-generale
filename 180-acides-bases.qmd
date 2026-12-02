@@ -2,11 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-- Définir les termes acide et base selon Arrhénius, Brønsted-Lowry et Lewis.
-- Définir le concept d'acides, bases et leurs conjugués.
-- Expliquer la notion de forces des acides et des bases en termes de dissociation.
-- Définir la constante d'acidité K<sub>a</sub> et de basicité K<sub>b</sub>.
-- Expliquer la notion d'autoprotolyse de l'eau et la relation entre |H<sub>3</sub>O<sup>+</sup>| et |OH<sup>-</sup>|.
+{{< include objectifs/acides-bases.qmd >}}
 
 :::
 

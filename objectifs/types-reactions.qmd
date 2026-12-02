@@ -1,0 +1,3 @@
+- Identifier les différents types de réactions.
+- Compléter et équilibrer une équation de réaction.
+- Expliquer la notion d'acidité, de basicité et de neutralité, d'indicateur coloré et de pH.

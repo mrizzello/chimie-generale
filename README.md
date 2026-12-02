@@ -49,12 +49,14 @@ tlmgr info --only-installed texlive-scripts | grep -i revision
 
 La révision affichée doit correspondre (à un jour près) à celle imprimée dans le log du step « Update TeX Live to latest (same as local) » du workflow.
 
-### Champ d'évaluation
+### Objectifs des chapitres
 
-Le script `scripts/evaluations/champ_evaluation.py` génère le « champ d'évaluation » d'un ou plusieurs chapitres à partir de leur bloc d'objectifs (`::: {.objectives data-latex=""}`).
+Les objectifs d'apprentissage de chaque chapitre sont rédigés dans `objectifs/<slug>.qmd` (une liste à puces, le slug étant celui du dossier d'exercices `exe/<slug>/`). Le chapitre les insère dans son encadré d'objectifs :
 
-```sh
-python3 scripts/evaluations/champ_evaluation.py 130 140
+```markdown
+::: {.objectives data-latex=""}
+
+{{< include objectifs/atome.qmd >}}
+
+:::
 ```
-
-Chaque argument identifie un chapitre par son numéro de préfixe (ex. `130`), son slug (ex. `stoechiometrie`) ou une sous-chaîne unique du nom de fichier. Le document généré est écrit dans `fields/` (dossier gitignoré).

@@ -1,0 +1,6 @@
+- Distinguer les propriétés physiques des propriétés chimiques de la matière.
+- Distinguer les transformations physiques des transformations chimiques.
+- Connaître les sept unités de base du Système International (SI).
+- Exprimer un nombre en notation scientifique et effectuer des opérations avec des puissances de 10.
+- Utiliser les préfixes du SI et convertir des unités.
+- Déterminer le nombre de chiffres significatifs d'une mesure et arrondir un résultat de calcul de manière cohérente.

@@ -1,0 +1,7 @@
+- Expliquer le concept de liaison chimique.
+- Identifier les différents types de liaisons chimiques.
+- Expliquer le concept d'électronégativité.
+- Reconnaître les ions que contient une molécule dans sa formule brute.
+- Dessiner la formule développée d'une molécule avec ses covalences et électrovalences.
+- Calculer la masse molaire d'une molécule à partir des masses atomiques des atomes qui la composent.
+- Calculer le nombre de moles/molécules que contient une masse donnée d'un composé.

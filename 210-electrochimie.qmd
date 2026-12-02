@@ -2,13 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-- Décrire la constitution et le fonctionnement d'une pile électrochimique.
-- Décrire comment sont définis les potentiels standards de réduction.
-- Définir le potentiel électrique d'une pile.
-- Utiliser les potentiels standards pour prédire la spontanéité d'une réaction.
-- Décrire la constitution et le fonctionnement d'une cellule électrolytique.
-- Prédire la réaction d’électrolyse d'un milieu réactionnel.
-- Utiliser la loi de Faraday pour effectuer des calculs stœchiométriques.
+{{< include objectifs/electrochimie.qmd >}}
 
 :::
 

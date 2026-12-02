@@ -1,0 +1,11 @@
+- Décrire comment les éléments sont organisés dans le tableau périodique donnant lieu à des périodes, des familles et des groupes.
+- Décrire les caractéristiques ondulatoires de la lumière (fréquence, longueur d'onde et énergie) et les régions générales du spectre électromagnétique.
+- Décrire la relation entre la longueur d'onde, la fréquence et l'énergie d'une onde électromagnétique.
+- Décrire comment la matière interagit avec les rayonnements électromagnétiques et mène aux spectres d'absorption et d'émission.
+- Repérer les éléments sur le tableau périodique et les classer en métaux, non-métaux ou métalloïdes.
+- Décrire la répartition des électrons en couches, sous-couches et orbitales autour du noyau atomique.
+- Prédire les configurations électroniques complète et simplifiée d'un élément grâce au tableau périodique.
+- Identifier les électrons de valence d'un atome et leur correspondance avec les différents groupes du tableau périodique.
+- Représenter la structure de Lewis d'un atome donné.
+- Définir les termes ions, cations et anions.
+- Utiliser la règle de l'octet pour prédire l'ion stable que formera un élément du bloc principal.

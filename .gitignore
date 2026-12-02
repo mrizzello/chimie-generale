@@ -15,6 +15,5 @@ chimie-generale_files
 
 /.venv/
 /slides/
-/fields/
 __pycache__/
 /index_files/

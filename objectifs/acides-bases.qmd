@@ -1,0 +1,5 @@
+- Définir les termes acide et base selon Arrhenius, Brønsted-Lowry et Lewis.
+- Définir le concept d'acides, bases et leurs conjugués.
+- Expliquer la notion de force des acides et des bases en termes de dissociation.
+- Définir la constante d'acidité K~a~ et de basicité K~b~.
+- Expliquer la notion d'autoprotolyse de l'eau et la relation entre |H~3~O^+^| et |OH^-^|.

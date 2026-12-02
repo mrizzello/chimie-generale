@@ -1,0 +1,5 @@
+- Expliquer la notion d'équilibre chimique et comment elle est liée aux vitesses de réaction.
+- Écrire l'expression de la constante d'équilibre associée à une équation chimique.
+- Prédire le sens d'une réaction à partir de la constante d'équilibre et des concentrations des réactifs et produits.
+- Calculer les concentrations d'équilibre à partir de la constante d'équilibre et de concentrations.
+- Utiliser le principe de Le Châtelier pour prévoir l'évolution d'un système chimique à l'équilibre.

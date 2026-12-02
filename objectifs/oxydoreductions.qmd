@@ -1,0 +1,5 @@
+- Attribuer les nombres d'oxydation aux différents éléments d'un composé.
+- Distinguer une réaction d’oxydoréduction.
+- Décrire les différents termes en lien avec les réactions d’oxydoréduction.
+- Déterminer la réaction spontanée entre deux couples oxred.
+- Équilibrer les équations d’oxydoréduction.

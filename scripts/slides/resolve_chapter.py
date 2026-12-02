@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Resolve Quarto {{< include >}} shortcodes in a chapter .qmd file.
 
-Splices in the content of included exercise files (exe/<slug>/NN.qmd), drops
+Splices in the content of included files (exercises exe/<slug>/NN.qmd,
+learning objectives objectifs/<slug>.qmd), drops
 the end-of-chapter LaTeX-only solutions include, and strips \\newpage markers
 (PDF pagination noise irrelevant to slide breaks).
 """

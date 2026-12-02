@@ -2,10 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-- Déterminer les quantités de matière de réactifs et de produits impliqués dans une réaction par des calculs stœchiométriques.
-- Déterminer le réactif limitant et le réactif en excès pour une réaction et des quantités de réactifs données.
-- Déterminer le rendement d'une réaction.
-- Effectuer des calculs stœchiométriques en tenant compte du rendement de la réaction.
+{{< include objectifs/stoechiometrie.qmd >}}
 
 :::
 

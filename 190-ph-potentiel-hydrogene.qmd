@@ -2,15 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-- Définir le pH et son échelle.
-- Calculer le pH des acides forts et des bases fortes.
-- Calculer le pH des acides faibles et des bases faibles.
-- Calculer le pH des acides polyprotiques.
-- Définir ce qu'est une solution tampon.
-- Calculer le pH d'une solution tampon.
-- Effectuer des calculs stœchiométriques sur la base d'une neutralisation donnée.
-- Tracer une courbe de titrage en calculant le pH pour différents volumes de solution titrante ajoutés.
-- Extraire les informations du tracé d'une courbe de titrage.
+{{< include objectifs/ph-potentiel-hydrogene.qmd >}}
 
 :::
 

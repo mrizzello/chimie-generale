@@ -2,9 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-- Classer un composé donné dans une des grandes familles de composés.
-- Donner la formule brute d’un composé à partir de son nom.
-- Donner le nom d’un composé à partir de sa formule brute.
+{{< include objectifs/nomenclature.qmd >}}
 
 :::
 

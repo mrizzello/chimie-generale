@@ -2,11 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-- Distinguer les trois états de la matière.
-- Décrire les propriétés macroscopiques et submicroscopiques de chaque état.
-- Identifier et décrire chaque changement d'état.
-- Connaître les facteurs qui influencent les points d'ébullition et de fusion.
-- Interpréter une courbe de changements d’états.
+{{< include objectifs/etats-matiere.qmd >}}
 
 :::
 

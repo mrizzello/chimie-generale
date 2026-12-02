@@ -1,0 +1,4 @@
+- Utiliser la théorie cinétique pour expliquer le comportement des gaz et la pression.
+- Convertir les différentes unités de pression.
+- Utiliser la loi des gaz parfaits pour calculer la pression, la température, le volume ou le nombre de moles d'un gaz parfait.
+- Utiliser la loi des gaz parfaits dans les calculs stœchiométriques impliquant des réactifs ou des produits gazeux.
