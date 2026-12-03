@@ -196,9 +196,41 @@ En résumé :
 | Dans une solution acide   |   \|$\ce{H3O}^{+}$\| > \|$\ce{OH}^{-}$\|            |
 | Dans une solution basique |   \|$\ce{H3O}^{+}$\| < \|$\ce{OH}^{-}$\|            |
 
-{{< include exe/acides-bases/100.qmd >}}
+## Relation entre K~a~ et K~b~ d'un couple acide-base
+
+Considérons un couple acide-base conjugué $\ce{HA}/\ce{A}^{-}$. L'acide réagit avec l'eau :
+
+$$
+\ce{HA_{(aq)} + H2O_{(l)} <=> H3O^{+}_{(aq)} + A^{-}_{(aq)}} \qquad K_a = \frac{|\ce{H3O}^{+}| \cdot |\ce{A}^{-}|}{|\ce{HA}|}
+$$
+
+et sa base conjuguée réagit aussi avec l'eau :
+
+$$
+\ce{A^{-}_{(aq)} + H2O_{(l)} <=> HA_{(aq)} + OH^{-}_{(aq)}} \qquad K_b = \frac{|\ce{HA}| \cdot |\ce{OH}^{-}|}{|\ce{A}^{-}|}
+$$
+
+En multipliant les deux constantes, les termes $|\ce{HA}|$ et $|\ce{A}^{-}|$ se simplifient :
+
+$$
+K_a \cdot K_b = \frac{|\ce{H3O}^{+}| \cdot \cancel{|\ce{A}^{-}|}}{\cancel{|\ce{HA}|}} \cdot \frac{\cancel{|\ce{HA}|} \cdot |\ce{OH}^{-}|}{\cancel{|\ce{A}^{-}|}} = |\ce{H3O}^{+}| \cdot |\ce{OH}^{-}| = K_e
+$$
+
+$$
+K_a \cdot K_b = K_e = 10^{-14} \quad \text{(à 25°C)}
+$$
+
+Cette relation traduit de façon quantitative le fait que **plus un acide est fort (K~a~ grand), plus sa base conjuguée est faible (K~b~ petit)**. Elle permet de calculer la constante de l'espèce conjuguée lorsque seule l'une des deux est donnée dans les tables.
+
+Par exemple, pour le couple $\ce{NH4^+}/\ce{NH3}$, avec $K_b(\ce{NH3}) = 1.8 \cdot 10^{-5}$ :
+
+$$
+K_a(\ce{NH4^+}) = \frac{K_e}{K_b} = \frac{10^{-14}}{1.8 \cdot 10^{-5}} = 5.6 \cdot 10^{-10}
+$$
 
 \newpage
+
+{{< include exe/acides-bases/100.qmd >}}
 
 {{< include exe/acides-bases/110.qmd >}}
 
@@ -211,7 +243,7 @@ En résumé :
 - Trois définitions des acides et des bases. Selon Arrhénius : un acide libère des ions $\ce{H}^{+}$, une base des ions $\ce{OH}^{-}$ en solution. Selon Brønsted-Lowry : un acide est un donneur de proton, une base un accepteur de proton. Selon Lewis : un acide est un accepteur de paire libre, une base un donneur de paire libre.
 - Un couple acide-base est formé d'un acide et de sa base conjuguée, qui ne diffèrent que d'un proton $\ce{H}^{+}$. Une espèce amphotère (ampholyte), comme l'eau, peut se comporter en acide ou en base selon le milieu.
 - Un acide (ou une base) est fort s'il se dissocie complètement, faible s'il ne se dissocie que partiellement. Plus un acide est fort, plus sa base conjuguée est faible ; la base conjuguée d'un acide fort est inerte.
-- La force d'un acide faible se mesure par la constante d'acidité $K_a$, celle d'une base faible par la constante de basicité $K_b$. Plus la constante est petite, plus l'acide (ou la base) est faible.
+- La force d'un acide faible se mesure par la constante d'acidité $K_a$, celle d'une base faible par la constante de basicité $K_b$. Plus la constante est petite, plus l'acide (ou la base) est faible. Pour un couple acide-base conjugué : $K_a \cdot K_b = K_e = 10^{-14}$ à 25°C.
 - L'eau subit une autoprotolyse : $\ce{2 H2O <=> H3O+ + OH-}$, de constante $K_e = |\ce{H3O}^{+}| \cdot |\ce{OH}^{-}| = 10^{-14}$ à 25°C. Dans l'eau pure $|\ce{H3O}^{+}| = |\ce{OH}^{-}| = 10^{-7}$ M.
 
 ## Exercices supplémentaires
