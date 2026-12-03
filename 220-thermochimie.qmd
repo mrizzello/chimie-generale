@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/thermochimie.qmd >}}
+{{< include objectifs/220-thermochimie.qmd >}}
 
 :::
 

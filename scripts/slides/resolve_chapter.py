@@ -2,7 +2,7 @@
 """Resolve Quarto {{< include >}} shortcodes in a chapter .qmd file.
 
 Splices in the content of included files (exercises exe/<slug>/NN.qmd,
-learning objectives objectifs/<slug>.qmd), drops
+learning objectives objectifs/<chapitre>.qmd), drops
 the end-of-chapter LaTeX-only solutions include, and strips \\newpage markers
 (PDF pagination noise irrelevant to slide breaks).
 """

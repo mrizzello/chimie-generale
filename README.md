@@ -51,12 +51,12 @@ La révision affichée doit correspondre (à un jour près) à celle imprimée d
 
 ### Objectifs des chapitres
 
-Les objectifs d'apprentissage de chaque chapitre sont rédigés dans `objectifs/<slug>.qmd` (une liste à puces, le slug étant celui du dossier d'exercices `exe/<slug>/`). Le chapitre les insère dans son encadré d'objectifs :
+Les objectifs d'apprentissage de chaque chapitre sont rédigés dans `objectifs/`, dans un fichier qui porte le même nom que le fichier chapitre (ex. `objectifs/50-atome.qmd` pour `50-atome.qmd`) et qui contient seulement une liste à puces. Le chapitre les insère dans son encadré d'objectifs :
 
 ```markdown
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/atome.qmd >}}
+{{< include objectifs/50-atome.qmd >}}
 
 :::
 ```

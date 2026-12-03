@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/melanges-corps-purs.qmd >}}
+{{< include objectifs/30-melanges-corps-purs.qmd >}}
 
 :::
 

@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/types-reactions.qmd >}}
+{{< include objectifs/120-types-reactions.qmd >}}
 
 :::
 

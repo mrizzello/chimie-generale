@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/equilibres.qmd >}}
+{{< include objectifs/160-equilibres.qmd >}}
 
 :::
 

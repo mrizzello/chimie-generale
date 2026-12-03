@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/electrochimie.qmd >}}
+{{< include objectifs/210-electrochimie.qmd >}}
 
 :::
 

@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/reactions-chimiques.qmd >}}
+{{< include objectifs/110-reactions-chimiques.qmd >}}
 
 :::
 

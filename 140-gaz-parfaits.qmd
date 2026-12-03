@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/gaz-parfaits.qmd >}}
+{{< include objectifs/140-gaz-parfaits.qmd >}}
 
 :::
 

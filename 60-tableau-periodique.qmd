@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/tableau-periodique.qmd >}}
+{{< include objectifs/60-tableau-periodique.qmd >}}
 
 :::
 

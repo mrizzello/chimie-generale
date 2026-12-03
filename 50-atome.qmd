@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/atome.qmd >}}
+{{< include objectifs/50-atome.qmd >}}
 
 :::
 

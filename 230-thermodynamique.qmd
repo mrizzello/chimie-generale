@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/thermodynamique.qmd >}}
+{{< include objectifs/230-thermodynamique.qmd >}}
 
 :::
 

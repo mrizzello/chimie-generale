@@ -2,7 +2,7 @@
 
 ::: {.objectives data-latex=""}
 
-{{< include objectifs/etats-matiere.qmd >}}
+{{< include objectifs/20-etats-de-la-matiere.qmd >}}
 
 :::
 
