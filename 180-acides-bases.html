@@ -321,8 +321,9 @@ window.Quarto = {
   <li><a href="#acides-et-bases-faibles" id="toc-acides-et-bases-faibles" class="nav-link" data-scroll-target="#acides-et-bases-faibles"><span class="header-section-number">18.6</span> Acides et bases faibles</a></li>
   <li><a href="#constante-dacidité-ka-et-constante-de-basicité-kb" id="toc-constante-dacidité-ka-et-constante-de-basicité-kb" class="nav-link" data-scroll-target="#constante-dacidité-ka-et-constante-de-basicité-kb"><span class="header-section-number">18.7</span> Constante d’acidité K<sub>a</sub> et constante de basicité K<sub>b</sub></a></li>
   <li><a href="#autoprotolyse-de-leau" id="toc-autoprotolyse-de-leau" class="nav-link" data-scroll-target="#autoprotolyse-de-leau"><span class="header-section-number">18.8</span> Autoprotolyse de l’eau</a></li>
-  <li><a href="#résumé" id="toc-résumé" class="nav-link" data-scroll-target="#résumé"><span class="header-section-number">18.9</span> Résumé</a></li>
-  <li><a href="#exercices-supplémentaires" id="toc-exercices-supplémentaires" class="nav-link" data-scroll-target="#exercices-supplémentaires"><span class="header-section-number">18.10</span> Exercices supplémentaires</a></li>
+  <li><a href="#relation-entre-ka-et-kb-dun-couple-acide-base" id="toc-relation-entre-ka-et-kb-dun-couple-acide-base" class="nav-link" data-scroll-target="#relation-entre-ka-et-kb-dun-couple-acide-base"><span class="header-section-number">18.9</span> Relation entre K<sub>a</sub> et K<sub>b</sub> d’un couple acide-base</a></li>
+  <li><a href="#résumé" id="toc-résumé" class="nav-link" data-scroll-target="#résumé"><span class="header-section-number">18.10</span> Résumé</a></li>
+  <li><a href="#exercices-supplémentaires" id="toc-exercices-supplémentaires" class="nav-link" data-scroll-target="#exercices-supplémentaires"><span class="header-section-number">18.11</span> Exercices supplémentaires</a></li>
   </ul>
 </nav>
     </div>
@@ -354,6 +355,7 @@ window.Quarto = {
 <li>Définir le concept d’acides, bases et leurs conjugués.</li>
 <li>Expliquer la notion de force des acides et des bases en termes de dissociation.</li>
 <li>Définir la constante d’acidité K<sub>a</sub> et de basicité K<sub>b</sub>.</li>
+<li>Relier les constantes K<sub>a</sub> et K<sub>b</sub> d’un couple acide-base conjugué.</li>
 <li>Expliquer la notion d’autoprotolyse de l’eau et la relation entre |H<sub>3</sub>O<sup>+</sup>| et |OH<sup>-</sup>|.</li>
 </ul>
 </div>
@@ -828,6 +830,29 @@ K_e = |\ce{H3O}^{+}| \cdot |\ce{OH}^{-}| = 10^{-14} \quad \text{(valeur à 25°C
 </tr>
 </tbody>
 </table>
+</section>
+<section id="relation-entre-ka-et-kb-dun-couple-acide-base" class="level2" data-number="18.9">
+<h2 data-number="18.9" class="anchored" data-anchor-id="relation-entre-ka-et-kb-dun-couple-acide-base"><span class="header-section-number">18.9</span> Relation entre K<sub>a</sub> et K<sub>b</sub> d’un couple acide-base</h2>
+<p>Considérons un couple acide-base conjugué <span class="math inline">\(\ce{HA}/\ce{A}^{-}\)</span>. L’acide réagit avec l’eau :</p>
+<p><span class="math display">\[
+\ce{HA_{(aq)} + H2O_{(l)} &lt;=&gt; H3O^{+}_{(aq)} + A^{-}_{(aq)}} \qquad K_a = \frac{|\ce{H3O}^{+}| \cdot |\ce{A}^{-}|}{|\ce{HA}|}
+\]</span></p>
+<p>et sa base conjuguée réagit aussi avec l’eau :</p>
+<p><span class="math display">\[
+\ce{A^{-}_{(aq)} + H2O_{(l)} &lt;=&gt; HA_{(aq)} + OH^{-}_{(aq)}} \qquad K_b = \frac{|\ce{HA}| \cdot |\ce{OH}^{-}|}{|\ce{A}^{-}|}
+\]</span></p>
+<p>En multipliant les deux constantes, les termes <span class="math inline">\(|\ce{HA}|\)</span> et <span class="math inline">\(|\ce{A}^{-}|\)</span> se simplifient :</p>
+<p><span class="math display">\[
+K_a \cdot K_b = \frac{|\ce{H3O}^{+}| \cdot \cancel{|\ce{A}^{-}|}}{\cancel{|\ce{HA}|}} \cdot \frac{\cancel{|\ce{HA}|} \cdot |\ce{OH}^{-}|}{\cancel{|\ce{A}^{-}|}} = |\ce{H3O}^{+}| \cdot |\ce{OH}^{-}| = K_e
+\]</span></p>
+<p><span class="math display">\[
+K_a \cdot K_b = K_e = 10^{-14} \quad \text{(à 25°C)}
+\]</span></p>
+<p>Cette relation traduit de façon quantitative le fait que <strong>plus un acide est fort (K<sub>a</sub> grand), plus sa base conjuguée est faible (K<sub>b</sub> petit)</strong>. Elle permet de calculer la constante de l’espèce conjuguée lorsque seule l’une des deux est donnée dans les tables.</p>
+<p>Par exemple, pour le couple <span class="math inline">\(\ce{NH4^+}/\ce{NH3}\)</span>, avec <span class="math inline">\(K_b(\ce{NH3}) = 1.8 \cdot 10^{-5}\)</span> :</p>
+<p><span class="math display">\[
+K_a(\ce{NH4^+}) = \frac{K_e}{K_b} = \frac{10^{-14}}{1.8 \cdot 10^{-5}} = 5.6 \cdot 10^{-10}
+\]</span></p>
 <div class="Exercise">
 <ol type="a">
 <li>Quelle est la concentration en ions <span class="math inline">\(\ce{H3O}^{+}\)</span> dans une solution d’acide perchlorique (<span class="math inline">\(\ce{HClO4}\)</span>) de 0.025 mol/L ? </li>
@@ -885,18 +910,18 @@ C_{final}^{\ce{H3O}^{+}} &amp;= 0.010\ M
 \]</span></p>
 </div>
 </section>
-<section id="résumé" class="level2" data-number="18.9">
-<h2 data-number="18.9" class="anchored" data-anchor-id="résumé"><span class="header-section-number">18.9</span> Résumé</h2>
+<section id="résumé" class="level2" data-number="18.10">
+<h2 data-number="18.10" class="anchored" data-anchor-id="résumé"><span class="header-section-number">18.10</span> Résumé</h2>
 <ul>
 <li>Trois définitions des acides et des bases. Selon Arrhénius : un acide libère des ions <span class="math inline">\(\ce{H}^{+}\)</span>, une base des ions <span class="math inline">\(\ce{OH}^{-}\)</span> en solution. Selon Brønsted-Lowry : un acide est un donneur de proton, une base un accepteur de proton. Selon Lewis : un acide est un accepteur de paire libre, une base un donneur de paire libre.</li>
 <li>Un couple acide-base est formé d’un acide et de sa base conjuguée, qui ne diffèrent que d’un proton <span class="math inline">\(\ce{H}^{+}\)</span>. Une espèce amphotère (ampholyte), comme l’eau, peut se comporter en acide ou en base selon le milieu.</li>
 <li>Un acide (ou une base) est fort s’il se dissocie complètement, faible s’il ne se dissocie que partiellement. Plus un acide est fort, plus sa base conjuguée est faible ; la base conjuguée d’un acide fort est inerte.</li>
-<li>La force d’un acide faible se mesure par la constante d’acidité <span class="math inline">\(K_a\)</span>, celle d’une base faible par la constante de basicité <span class="math inline">\(K_b\)</span>. Plus la constante est petite, plus l’acide (ou la base) est faible.</li>
+<li>La force d’un acide faible se mesure par la constante d’acidité <span class="math inline">\(K_a\)</span>, celle d’une base faible par la constante de basicité <span class="math inline">\(K_b\)</span>. Plus la constante est petite, plus l’acide (ou la base) est faible. Pour un couple acide-base conjugué : <span class="math inline">\(K_a \cdot K_b = K_e = 10^{-14}\)</span> à 25°C.</li>
 <li>L’eau subit une autoprotolyse : <span class="math inline">\(\ce{2 H2O &lt;=&gt; H3O+ + OH-}\)</span>, de constante <span class="math inline">\(K_e = |\ce{H3O}^{+}| \cdot |\ce{OH}^{-}| = 10^{-14}\)</span> à 25°C. Dans l’eau pure <span class="math inline">\(|\ce{H3O}^{+}| = |\ce{OH}^{-}| = 10^{-7}\)</span> M.</li>
 </ul>
 </section>
-<section id="exercices-supplémentaires" class="level2" data-number="18.10">
-<h2 data-number="18.10" class="anchored" data-anchor-id="exercices-supplémentaires"><span class="header-section-number">18.10</span> Exercices supplémentaires</h2>
+<section id="exercices-supplémentaires" class="level2" data-number="18.11">
+<h2 data-number="18.11" class="anchored" data-anchor-id="exercices-supplémentaires"><span class="header-section-number">18.11</span> Exercices supplémentaires</h2>
 <div class="Exercise">
 <p>L’ion dihydrogénophosphate <span class="math inline">\(\ce{H2PO4}^{-}\)</span> est amphotère.</p>
 <ol type="1">

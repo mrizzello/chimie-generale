@@ -386,6 +386,11 @@ par la relation&nbsp;:</p>
 |\ce{H3O}^{+}_{(aq)}| = 10^{-pH}
 \]</span></p>
 <p>Afin de simplifier les calculs de pH, la convention “<span class="math inline">\(p\)</span>” est utilisée comme préfixe pour signifier “<span class="math inline">\(-log\)</span>” (<span class="math inline">\(pKa\)</span>, <span class="math inline">\(pKb\)</span>, <span class="math inline">\(pKe\)</span>, <span class="math inline">\(pH\)</span>, <span class="math inline">\(pOH\)</span>).</p>
+<p>Appliquée au produit ionique de l’eau et à la relation <span class="math inline">\(K_a \cdot K_b = K_e\)</span> d’un couple acide-base conjugué, cette convention donne :</p>
+<p><span class="math display">\[
+pK_e = 14 \qquad\qquad pK_a + pK_b = pK_e = 14 \quad \text{(à 25°C)}
+\]</span></p>
+<p>Plus le pK<sub>a</sub> d’un acide est <strong>petit</strong>, plus l’acide est <strong>fort</strong> et plus sa base conjuguée est faible (pK<sub>b</sub> grand).</p>
 <p>À une température de 25°C, l’échelle de pH se divise comme suit&nbsp;:</p>
 <table class="caption-top table">
 <tbody>
@@ -1510,10 +1515,7 @@ pH = pK_a + \log \frac{|\ce{A}^{-}|}{|\ce{HA}|}
 \]</span> Où <span class="math inline">\(|\ce{A}^{-}|\)</span> est la concentration de la base conjuguée et <span class="math inline">\(|\ce{HA}|\)</span> est la concentration de l’acide faible.</p></li>
 </ol>
 <p>Cette équation est applicable lorsque l’approximation de <span class="math inline">\(x\)</span> est valide et que les concentrations des constituants du tampon sont au moins 100 fois supérieures à la valeur de <span class="math inline">\(K_a\)</span>.</p>
-<p>Pour un tampon formé d’une base faible et de son acide conjugué, le <span class="math inline">\(pK_a\)</span> peut être déduit du <span class="math inline">\(pK_b\)</span> par la relation&nbsp;:</p>
-<p><span class="math display">\[
-pK_a + pK_b = 14 \quad \text{avec } pK_b = - \log K_b
-\]</span></p>
+<p>Pour un tampon formé d’une base faible et de son acide conjugué, le <span class="math inline">\(pK_a\)</span> se déduit du <span class="math inline">\(pK_b\)</span> par la relation <span class="math inline">\(pK_a = 14 - pK_b\)</span> (voir plus haut).</p>
 <div class="Exercise">
 <p>Calculez le pH d’une solution tampon constituée d’une solution de <span class="math inline">\(\ce{HF}\)</span> 0.15 M et de <span class="math inline">\(\ce{NaF}\)</span> 0.15 M. </p>
 </div>
@@ -2233,6 +2235,7 @@ C_a = \frac{C_b V_b}{V_a} = \frac{0.10 \cdot 25.0}{25.0} = 0.10 \text{ M}
 <h2 data-number="19.8" class="anchored" data-anchor-id="résumé"><span class="header-section-number">19.8</span> Résumé</h2>
 <ul>
 <li>Le pH mesure l’acidité d’une solution : <span class="math inline">\(pH = -\log|\ce{H3O}^{+}|\)</span> et <span class="math inline">\(|\ce{H3O}^{+}| = 10^{-pH}\)</span>.</li>
+<li>Pour un couple acide-base conjugué : <span class="math inline">\(pK_a + pK_b = 14\)</span> à 25°C.</li>
 <li>Acides forts et bases fortes : dissociation complète.</li>
 <li>Acide faible : dissociation partielle. On calcule <span class="math inline">\(|\ce{H3O}^{+}|\)</span> par un tableau de variations et <span class="math inline">\(K_a\)</span>, avec l’approximation. De même pour une base faible avec <span class="math inline">\(K_b\)</span>.</li>
 <li>Un polyacide libère ses protons un à un ; en général seule la première déprotonation contribue notablement au pH.</li>
