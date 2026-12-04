@@ -1,0 +1,29 @@
+::: {.Exercise data-latex=""}
+
+On mélange 60 mL d'acide formique ($\ce{HCOOH}$, $K_a = 1.78 \cdot 10^{-4}$) 0.1 M et 20 mL d'une solution d'hydroxyde de potassium ($\ce{KOH}$) 0.12 M. Calculez le pH du mélange.
+\vspace{\stretch{1}}
+
+:::
+
+::: {.Answer data-latex=""}
+
+La neutralisation est totale : $\ce{HCOOH(aq) + OH^{-}(aq) -> HCOO^{-}(aq) + H2O(l)}$ (proportions 1:1).
+
+Quantités initiales :
+$$
+n(\ce{HCOOH}) = 0.1 \text{ M} \cdot 0.06 \text{ L} = 6 \cdot 10^{-3} \text{ mol} \qquad n(\ce{OH^{-}}) = 0.12 \text{ M} \cdot 0.02 \text{ L} = 2.4 \cdot 10^{-3} \text{ mol}
+$$
+L'acide faible est en excès. Après neutralisation, dans $V_{tot} = 60 \text{ mL} + 20 \text{ mL} = 80 \text{ mL}$ :
+$$
+|\ce{HCOOH}| = \frac{6 \cdot 10^{-3} \text{ mol} - 2.4 \cdot 10^{-3} \text{ mol}}{0.08 \text{ L}} = 0.045 \text{ M} \qquad |\ce{HCOO}^{-}| = \frac{2.4 \cdot 10^{-3} \text{ mol}}{0.08 \text{ L}} = 0.03 \text{ M}
+$$
+Tableau de variation pour $\ce{HCOOH + H2O <=> H3O+ + HCOO^{-}}$ : $|\ce{HCOOH}| = 0.045 - x$, $|\ce{H3O}^{+}| = x$, $|\ce{HCOO}^{-}| = 0.03 + x$.
+$$
+K_a = \frac{x \cdot (0.03 + \cancel{x})}{0.045 - \cancel{x}} = 1.78 \cdot 10^{-4} \quad \Rightarrow \quad x = \frac{1.78 \cdot 10^{-4} \cdot 0.045 \text{ M}}{0.03 \text{ M}} = 2.67 \cdot 10^{-4} \text{ M}
+$$
+L'approximation est valide : $\frac{2.67 \cdot 10^{-4} \text{ M}}{0.03 \text{ M}} = 0.89\% < 5\%$.
+$$
+pH = -\log 2.67 \cdot 10^{-4} = 3.57
+$$
+
+:::

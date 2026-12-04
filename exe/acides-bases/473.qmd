@@ -1,0 +1,23 @@
+::: {.Exercise data-latex=""}
+
+On mélange 20 mL d'acide chlorhydrique ($\ce{HCl}$) 0.25 M et 15 mL d'une solution d'hydroxyde de baryum ($\ce{Ba(OH)2}$, base forte) 0.1 M. Calculez le pH du mélange.
+\vspace{\stretch{1}}
+
+:::
+
+::: {.Answer data-latex=""}
+
+$\ce{Ba(OH)2}$ libère deux ions hydroxyde : $\ce{Ba(OH)2 -> Ba^{2+} + 2 OH^{-}}$. La neutralisation s'écrit :
+$$
+\ce{2 HCl(aq) + Ba(OH)2(aq) -> BaCl2(aq) + 2 H2O(l)}
+$$
+Quantités initiales :
+$$
+n(\ce{H3O+}) = 0.25 \text{ M} \cdot 0.02 \text{ L} = 5 \cdot 10^{-3} \text{ mol} \qquad n(\ce{OH^{-}}) = 2 \cdot 0.1 \text{ M} \cdot 0.015 \text{ L} = 3 \cdot 10^{-3} \text{ mol}
+$$
+L'acide fort est en excès : $n(\ce{H3O+})^* = 5 \cdot 10^{-3} \text{ mol} - 3 \cdot 10^{-3} \text{ mol} = 2 \cdot 10^{-3} \text{ mol}$, dans $V_{tot} = 20 \text{ mL} + 15 \text{ mL} = 35 \text{ mL}$.
+$$
+|\ce{H3O}^{+}| = \frac{2 \cdot 10^{-3} \text{ mol}}{0.035 \text{ L}} = 5.71 \cdot 10^{-2} \text{ M} \qquad pH = -\log 5.71 \cdot 10^{-2} = 1.24
+$$
+
+:::

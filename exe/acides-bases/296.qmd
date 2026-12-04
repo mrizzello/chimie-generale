@@ -1,0 +1,41 @@
+::: {.Exercise data-latex=""}
+
+On mélange une solution d'acide acétique ($\ce{CH3COOH}$, $K_a = 1.78 \cdot 10^{-5}$) et une solution d'hydroxyde de sodium ($\ce{NaOH}$). Calculez le pH du mélange dans les deux cas suivants.
+
+**a)** 50 mL de $\ce{CH3COOH}$ 0.2 M et 30 mL de $\ce{NaOH}$ 0.15 M.
+\vspace{\stretch{1}}
+
+**b)** 25 mL de $\ce{CH3COOH}$ 0.1 M et 40 mL de $\ce{NaOH}$ 0.1 M.
+\vspace{\stretch{1}}
+
+:::
+
+::: {.Answer data-latex=""}
+
+**a)** Quantités initiales :
+$$
+n(\ce{CH3COOH}) = 0.2 \text{ M} \cdot 0.05 \text{ L} = 1 \cdot 10^{-2} \text{ mol} \qquad n(\ce{OH^{-}}) = 0.15 \text{ M} \cdot 0.03 \text{ L} = 4.5 \cdot 10^{-3} \text{ mol}
+$$
+L'acide faible est en excès. Après neutralisation, dans $V_{tot} = 50 \text{ mL} + 30 \text{ mL} = 80 \text{ mL}$ :
+$$
+|\ce{CH3COOH}| = \frac{1 \cdot 10^{-2} \text{ mol} - 4.5 \cdot 10^{-3} \text{ mol}}{0.08 \text{ L}} = 0.0688 \text{ M} \qquad |\ce{CH3COO}^{-}| = \frac{4.5 \cdot 10^{-3} \text{ mol}}{0.08 \text{ L}} = 0.0563 \text{ M}
+$$
+Tableau de variation pour $\ce{CH3COOH + H2O <=> H3O+ + CH3COO^{-}}$ : les concentrations à l'équilibre sont $|\ce{CH3COOH}| = 0.0688 - x$, $|\ce{H3O}^{+}| = x$ et $|\ce{CH3COO}^{-}| = 0.0563 + x$ (l'ion acétate formé est présent dès le départ).
+$$
+K_a = \frac{x \cdot (0.0563 + \cancel{x})}{0.0688 - \cancel{x}} = 1.78 \cdot 10^{-5} \quad \Rightarrow \quad x = \frac{1.78 \cdot 10^{-5} \cdot 0.0688 \text{ M}}{0.0563 \text{ M}} = 2.18 \cdot 10^{-5} \text{ M}
+$$
+L'approximation est valide : $\frac{2.18 \cdot 10^{-5} \text{ M}}{0.0563 \text{ M}} = 0.04\% < 5\%$.
+$$
+pH = -\log 2.18 \cdot 10^{-5} = 4.66
+$$
+
+**b)** Quantités initiales :
+$$
+n(\ce{CH3COOH}) = 0.1 \text{ M} \cdot 0.025 \text{ L} = 2.5 \cdot 10^{-3} \text{ mol} \qquad n(\ce{OH^{-}}) = 0.1 \text{ M} \cdot 0.04 \text{ L} = 4 \cdot 10^{-3} \text{ mol}
+$$
+La base forte est en excès : $n(\ce{OH^{-}})^* = 4 \cdot 10^{-3} \text{ mol} - 2.5 \cdot 10^{-3} \text{ mol} = 1.5 \cdot 10^{-3} \text{ mol}$, dans $V_{tot} = 25 \text{ mL} + 40 \text{ mL} = 65 \text{ mL}$. La contribution de l'ion acétate (base faible) est négligeable face à la base forte.
+$$
+|\ce{OH}^{-}| = \frac{1.5 \cdot 10^{-3} \text{ mol}}{0.065 \text{ L}} = 2.31 \cdot 10^{-2} \text{ M} \qquad pH = 14 + \log 2.31 \cdot 10^{-2} = 12.36
+$$
+
+:::

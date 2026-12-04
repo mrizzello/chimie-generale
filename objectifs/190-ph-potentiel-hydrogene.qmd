@@ -1,6 +1,7 @@
 - Définir le pH et son échelle.
 - Calculer le pH des acides forts et des bases fortes.
 - Calculer le pH des acides faibles et des bases faibles.
+- Calculer le pH d'un mélange acide-base après neutralisation.
 - Calculer le pH des acides polyprotiques.
 - Définir ce qu'est une solution tampon.
 - Calculer le pH d'une solution tampon.

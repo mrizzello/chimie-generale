@@ -1,0 +1,33 @@
+::: {.Exercise data-latex=""}
+
+On mélange une solution d'acide chlorhydrique ($\ce{HCl}$) et une solution d'hydroxyde de sodium ($\ce{NaOH}$). Calculez le pH du mélange dans les deux cas suivants.
+
+**a)** 40 mL de $\ce{HCl}$ 0.15 M et 25 mL de $\ce{NaOH}$ 0.2 M.
+\vspace{\stretch{1}}
+
+**b)** 30 mL de $\ce{HCl}$ 0.1 M et 50 mL de $\ce{NaOH}$ 0.08 M.
+\vspace{\stretch{1}}
+
+:::
+
+::: {.Answer data-latex=""}
+
+**a)** Quantités initiales :
+$$
+n(\ce{H3O+}) = 0.15 \text{ M} \cdot 0.04 \text{ L} = 6 \cdot 10^{-3} \text{ mol} \qquad n(\ce{OH^{-}}) = 0.2 \text{ M} \cdot 0.025 \text{ L} = 5 \cdot 10^{-3} \text{ mol}
+$$
+L'acide fort est en excès : $n(\ce{H3O+})^* = 6 \cdot 10^{-3} \text{ mol} - 5 \cdot 10^{-3} \text{ mol} = 1 \cdot 10^{-3} \text{ mol}$, dans $V_{tot} = 40 \text{ mL} + 25 \text{ mL} = 65 \text{ mL}$.
+$$
+|\ce{H3O}^{+}| = \frac{1 \cdot 10^{-3} \text{ mol}}{0.065 \text{ L}} = 1.54 \cdot 10^{-2} \text{ M} \qquad pH = -\log 1.54 \cdot 10^{-2} = 1.81
+$$
+
+**b)** Quantités initiales :
+$$
+n(\ce{H3O+}) = 0.1 \text{ M} \cdot 0.03 \text{ L} = 3 \cdot 10^{-3} \text{ mol} \qquad n(\ce{OH^{-}}) = 0.08 \text{ M} \cdot 0.05 \text{ L} = 4 \cdot 10^{-3} \text{ mol}
+$$
+La base forte est en excès : $n(\ce{OH^{-}})^* = 4 \cdot 10^{-3} \text{ mol} - 3 \cdot 10^{-3} \text{ mol} = 1 \cdot 10^{-3} \text{ mol}$, dans $V_{tot} = 30 \text{ mL} + 50 \text{ mL} = 80 \text{ mL}$.
+$$
+|\ce{OH}^{-}| = \frac{1 \cdot 10^{-3} \text{ mol}}{0.08 \text{ L}} = 1.25 \cdot 10^{-2} \text{ M} \qquad pH = 14 + \log 1.25 \cdot 10^{-2} = 12.1
+$$
+
+:::

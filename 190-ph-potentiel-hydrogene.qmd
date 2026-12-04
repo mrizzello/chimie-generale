@@ -31,8 +31,6 @@ $$
 
 Plus le pK~a~ d'un acide est **petit**, plus l'acide est **fort** et plus sa base conjuguée est faible (pK~b~ grand).
 
-\newpage
-
 À une température de 25°C, l'échelle de pH se divise comme suit :
 
 |        |                         |
@@ -322,6 +320,24 @@ $$
 {{< include exe/acides-bases/280.qmd >}}
 
 {{< include exe/acides-bases/290.qmd >}}
+
+\newpage
+
+## pH et neutralisation
+
+Lorsqu'on mélange un acide et une base, ils réagissent selon une réaction de neutralisation, considérée comme totale. Le réactif limitant est entièrement consommé.
+
+Pour calculer le pH du mélange, il faut d'abord déterminer les quantités initiales ($n = C \cdot V$) de l'acide et de la base, puis identifier l'**espèce en excès** et la quantité qui en reste après la neutralisation.
+
+Il faut également déterminer le **volume final** ($V_{tot} = V_a + V_b$) afin de calculer la concentration de l'espèce en excès. 
+
+Le pH se calcule ensuite avec une méthode vue précédemment.
+
+{{< include exe/acides-bases/293.qmd >}}
+
+{{< include exe/acides-bases/296.qmd >}}
+
+\newpage
 
 ## pH des acides polyprotiques
 
@@ -649,6 +665,7 @@ La méthode des tangentes est une technique graphique pour déterminer le **poin
 - Pour un couple acide-base conjugué : $pK_a + pK_b = 14$ à 25°C.
 - Acides forts et bases fortes : dissociation complète.
 - Acide faible : dissociation partielle. On calcule $|\ce{H3O}^{+}|$ par un tableau de variations et $K_a$, avec l'approximation. De même pour une base faible avec $K_b$.
+- Pour un mélange d'un acide et d'une base, on détermine l'espèce en excès après la neutralisation et le volume final, puis on calcule le pH avec la méthode adaptée à cette espèce.
 - Un polyacide libère ses protons un à un ; en général seule la première déprotonation contribue notablement au pH.
 - Une solution tampon maintient un pH quasi constant. On calcule son pH par la relation de Henderson-Hasselbalch.
 - Un titrage repose sur une neutralisation ; au point d'équivalence, les réactifs sont en proportions stœchiométriques. Le long d'une courbe de titrage, on calcule le pH selon la zone (acide ou base en excès, tampon, équivalence).
@@ -657,6 +674,14 @@ La méthode des tangentes est une technique graphique pour déterminer le **poin
 \newpage
 
 ## Exercices supplémentaires
+
+{{< include exe/acides-bases/473.qmd >}}
+
+{{< include exe/acides-bases/475.qmd >}}
+
+{{< include exe/acides-bases/477.qmd >}}
+
+\newpage
 
 {{< include exe/acides-bases/480.qmd >}}
 

@@ -1,0 +1,33 @@
+::: {.Exercise data-latex=""}
+
+On mélange 50 mL d'ammoniaque ($\ce{NH3}$) 0.2 M et 30 mL d'acide chlorhydrique ($\ce{HCl}$) 0.2 M. Le $K_a$ de l'ion ammonium ($\ce{NH4+}$) vaut $6.03 \cdot 10^{-10}$. Calculez le pH du mélange.
+\vspace{\stretch{1}}
+
+:::
+
+::: {.Answer data-latex=""}
+
+La neutralisation est totale : $\ce{NH3(aq) + H3O+(aq) -> NH4+(aq) + H2O(l)}$ (proportions 1:1).
+
+Quantités initiales :
+$$
+n(\ce{NH3}) = 0.2 \text{ M} \cdot 0.05 \text{ L} = 1 \cdot 10^{-2} \text{ mol} \qquad n(\ce{H3O+}) = 0.2 \text{ M} \cdot 0.03 \text{ L} = 6 \cdot 10^{-3} \text{ mol}
+$$
+La base faible est en excès. Après neutralisation, dans $V_{tot} = 50 \text{ mL} + 30 \text{ mL} = 80 \text{ mL}$ :
+$$
+|\ce{NH3}| = \frac{1 \cdot 10^{-2} \text{ mol} - 6 \cdot 10^{-3} \text{ mol}}{0.08 \text{ L}} = 0.05 \text{ M} \qquad |\ce{NH4}^{+}| = \frac{6 \cdot 10^{-3} \text{ mol}}{0.08 \text{ L}} = 0.075 \text{ M}
+$$
+Constante de basicité de $\ce{NH3}$ :
+$$
+K_b = \frac{K_e}{K_a} = \frac{10^{-14}}{6.03 \cdot 10^{-10}} = 1.66 \cdot 10^{-5}
+$$
+Tableau de variation pour $\ce{NH3 + H2O <=> NH4+ + OH^{-}}$ : $|\ce{NH3}| = 0.05 - x$, $|\ce{NH4}^{+}| = 0.075 + x$, $|\ce{OH}^{-}| = x$.
+$$
+K_b = \frac{(0.075 + \cancel{x}) \cdot x}{0.05 - \cancel{x}} = 1.66 \cdot 10^{-5} \quad \Rightarrow \quad x = \frac{1.66 \cdot 10^{-5} \cdot 0.05 \text{ M}}{0.075 \text{ M}} = 1.11 \cdot 10^{-5} \text{ M}
+$$
+L'approximation est valide : $\frac{1.11 \cdot 10^{-5} \text{ M}}{0.05 \text{ M}} = 0.02\% < 5\%$.
+$$
+pH = 14 + \log 1.11 \cdot 10^{-5} = 9.04
+$$
+
+:::
